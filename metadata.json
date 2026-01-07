@@ -1,0 +1,7 @@
+{
+  "name": "Recipept: Smart Food Insights",
+  "description": "An AI-powered receipt analysis platform that extracts data from grocery shopping receipts to provide nutritional and behavioral insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
